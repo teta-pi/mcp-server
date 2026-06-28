@@ -1,0 +1,19 @@
+{
+  "name": "@ttpi/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for TETA+PI verification protocol",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "verification", "agent-internet", "trust", "c2pa", "bitcoin"],
+  "author": "TETA+PI <hello@tetapi.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/teta-pi/mcp-server"
+  },
+  "homepage": "https://tetapi.dev"
+}
