@@ -1,3 +1,9 @@
+> 🗄 **Archived 2026-07-14.** This repo pre-dated the real MCP server —
+> README/LICENSE only, no code. The actual deployed MCP server (live at
+> `mcp.tetapi.dev`, 7 tools) is [`teta-pi/mcp`](https://github.com/teta-pi/mcp).
+> The connect URL below is also stale — the real one is
+> `https://mcp.tetapi.dev/sse`.
+
 # @ttpi/mcp-server
 
 > TETA+PI verification protocol — MCP server.
